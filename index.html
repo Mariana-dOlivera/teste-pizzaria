@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pedido de Pizza</title>
+  <link rel="stylesheet" href="formulario.css">
+  <script src="formulario.js"></script>
+</head>
+<body>
+
+  <form id="pizzaForm">
+    <h1>Pedido de Pizza</h1>
+
+    <label>Nome:</label>
+    <input type="text" name="nome" required>
+
+    <label>E-mail:</label>
+    <input type="email" name="email" required>
+
+    <label>Tamanho:</label>
+    <div class="options">
+      <label><input type="radio" name="tamanho" value="GG"> GG</label>
+      <label><input type="radio" name="tamanho" value="G"> G</label>
+      <label><input type="radio" name="tamanho" value="M"> M</label>
+      <label><input type="radio" name="tamanho" value="P"> P</label>
+    </div>
+
+    <label>Borda:</label>
+    <div class="options">
+      <label><input type="radio" name="borda" value="Sem borda" checked> Sem borda</label>
+      <label><input type="radio" name="borda" value="Borda falsa"> Falsa</label>
+      <label><input type="radio" name="borda" value="Cheddar"> Cheddar</label>
+      <label><input type="radio" name="borda" value="Catupiry"> Catupiry</label>
+    </div>
+
+    <label>Sabor salgado:</label>
+    <select name="sabor-salgado">
+      <option>Nenhuma</option>
+      <option>Calabresa</option>
+      <option>Quatro queijos</option>
+      <option>Carnívora</option>
+      <option>Vegetariana</option>
+      <option>Presunto</option>
+      <option>Frango</option>
+      <option>Lombinho</option>
+    </select>
+
+    <label>Sabor doce:</label>
+    <select name="sabor-doce">
+      <option>Nenhuma</option>
+      <option>Morango com chocolate</option>
+      <option>Brigadeiro</option>
+      <option>Chocolate branco</option>
+      <option>Beijinho</option>
+    </select>
+
+    <label>Adicionais:</label>
+    <div class="options">
+      <label><input type="checkbox" name="adicionais" value="Azeitonas"> Azeitonas</label>
+      <label><input type="checkbox" name="adicionais" value="Milho"> Milho</label>
+      <label><input type="checkbox" name="adicionais" value="Queijo extra"> Queijo</label>
+      <label><input type="checkbox" name="adicionais" value="Abacaxi"> Abacaxi</label>
+      <label><input type="checkbox" name="adicionais" value="Molho extra"> Molho</label>
+      <label><input type="checkbox" name="adicionais" value="Catupiry extra"> Catupiry</label>
+      <label><input type="checkbox" name="adicionais" value="Recheio extra"> Recheio</label>
+    </div>
+
+    <label>Molhos:</label>
+    <div class="options">
+      <label><input type="checkbox" name="molhos" value="Maionese"> Maionese</label>
+      <label><input type="checkbox" name="molhos" value="Maionese verde"> Verde</label>
+      <label><input type="checkbox" name="molhos" value="Ketchup"> Ketchup</label>
+      <label><input type="checkbox" name="molhos" value="Mostarda"> Mostarda</label>
+    </div>
+
+    <label>Observações:</label>
+    <textarea name="mensagem" rows="5"></textarea>
+
+    <label>Data e hora de entrega:</label>
+    <input type="datetime-local" name="data-entrega">
+
+    <label>Endereço:</label>
+    <input type="text" name="endereco" required>
+
+    <input type="submit" value="Confirmar">
+  </form>
+</body>
+</html>
